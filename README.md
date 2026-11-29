@@ -4,21 +4,19 @@
 
 Este mini-sistema tem como objetivo melhorar o fluxo de trabalho de uma oficina mecânica. A ideia surgiu de uma situação que observei em São Jorge, minha cidade, onde as ordens de serviço são feitas em folhas de papel e o estoque é conferido olhando a prateleira.
 
-O sistema reúne em um só lugar o cadastro de clientes, veículos e peças, o controle de estoque, as ordens de serviço com orçamento e um calendário de atendimentos.
+O sistema reúne em um só lugar o cadastro de clientes, veículos e peças, o controle de estoque e as ordens de serviço com orçamento.
 
 ### Quem usa
 
-O mecânico é o usuário principal: cadastra, controla o estoque, abre as ordens e organiza a agenda. O cliente recebe as notificações no WhatsApp, como o orçamento, o andamento da ordem e as cobranças. O sistema é pensado para oficinas de pequeno porte, e cada oficina usa sua própria instância, com banco de dados separado.
+O mecânico é o usuário principal: cadastra, controla o estoque, abre as ordens. O cliente recebe as notificações no WhatsApp, como o orçamento e o andamento da ordem. O sistema é pensado para oficinas de pequeno porte, e cada oficina usa sua própria instância, com banco de dados separado.
 
 ### O que o sistema faz
 
 - Cadastra clientes, modelos de veículo e os veículos de cada cliente.
-- Cadastra peças, controla as entradas e saídas do estoque avisa quando uma peça chega ao estoque mínimo e mostra em quais modelos cada peça serve.
+- Cadastra peças, controla as entradas e saídas do estoque, avisa quando uma peça chega ao estoque mínimo e mostra em quais modelos cada peça serve.
 - Abre ordens de serviço com orçamento, dá baixa nas peças usadas e registra a encomenda das que faltam.
 - Envia o orçamento ao cliente, que aprova ou recusa por mensagem no WhatsApp. Se a mensagem falhar ou a resposta for inválida, o mecânico registra a decisão manualmente.
-- Agenda atendimentos em um calendário.
-- Registra a cobrança, quando o mecânico decide cobrar pelo sistema, e a confirmação do pagamento.
-- Gera relatórios de clientes, veículos, estoque e ordens de serviço.
+- Registra a confirmação do pagamento, feito fora do sistema.
 
 ### O que fica de fora
 

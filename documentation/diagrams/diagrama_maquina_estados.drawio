@@ -49,7 +49,7 @@
         <mxCell id="t1" edge="1" parent="1" source="aberta" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aprov" value="gerar orçamento">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t2" edge="1" parent="1" source="aprov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aberta" value="adicionar peça&lt;br&gt;(novo orçamento)">
+        <mxCell id="t2" edge="1" parent="1" source="aprov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aberta" value="alterar peças ou valores&lt;br&gt;(novo orçamento)">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="t3" edge="1" parent="1" source="aprov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="aprovada" value="cliente aprova">
@@ -95,6 +95,14 @@
         </mxCell>
         <mxCell id="t16" edge="1" parent="1" source="cancelada" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="fim2" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t17" edge="1" parent="1" source="aprov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.05;exitY=1;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" target="peca" value="adicionar peça sem estoque&lt;br&gt;(novo orçamento)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="365"/>
+              <mxPoint x="246" y="365"/>
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>

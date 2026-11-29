@@ -10,19 +10,19 @@ Cliente
 Mecânico (registra a decisão manualmente, quando necessário)
 
 ## Resumo
-Permitir que o cliente analise o orçamento enviado por mensagem automática via WhatsApp e responda com aprovação ou recusa, liberando ou não o início dos serviços. Estende o UC03 Gerenciar ordem de serviço, no passo 7.
+Permitir que o cliente analise o orçamento enviado por mensagem automática via WhatsApp e responda com aprovação ou recusa, liberando ou não o início dos serviços. É incluído pelo UC03 Gerenciar ordem de serviço, no passo 7.
 
 ## Pré-condições
-Existe uma ordem de serviço do cliente com o orçamento gerado e o status "aguardando aprovação", e o cliente tem WhatsApp cadastrado.
+Existe uma ordem de serviço do cliente com o orçamento gerado e o status "aguardando aprovação", e o cliente tem WhatsApp cadastrado. O caso de uso é disparado pelo passo 7 do UC03.
 
 ## Pós-condições
 Decisão do cliente registrada no orçamento. Se aprovado, a ordem passa para "aprovada", permitindo o início da execução (RN01) e travando novas peças e alterações (RN07). Se recusado, a ordem é cancelada e um novo atendimento exige uma nova ordem de serviço (RN08).
 
 ## FLUXO PRINCIPAL
 ### Fluxo principal
-1. O sistema envia ao WhatsApp do cliente uma mensagem automática com o orçamento, com os serviços, as peças e o valor total, com a orientação de como aprovar ou recusar. (RN04)
+1. O sistema envia ao WhatsApp do cliente uma mensagem automática com o orçamento, com os serviços, as peças e o valor total, com o número da ordem e a orientação de como aprovar ou recusar. (RN04)
 2. O cliente analisa o orçamento.
-3. O cliente responde à mensagem automática e aprova o orçamento.
+3. O cliente responde à mensagem automática e aprova o orçamento. A resposta é associada à ordem da mensagem respondida.
 4. O sistema registra a aprovação recebida por WhatsApp e altera o status da ordem para "aprovada". (RN01)
 5. O sistema informa ao cliente, pelo WhatsApp, que o serviço poderá ser iniciado.
 
@@ -30,7 +30,7 @@ Decisão do cliente registrada no orçamento. Se aprovado, a ordem passa para "a
 ### FA01
 3. Cliente recusa o orçamento
    3.1 O cliente responde à mensagem automática e recusa o orçamento.
-   3.2 O sistema registra a recusa e cancela a ordem, devolvendo ao estoque as peças já baixadas (UC03, FA02). (RN08)
+   3.2 O sistema registra a recusa e cancela a ordem (UC03, FA02, que devolve as peças ao estoque). (RN08)
    3.3 Um novo atendimento exige uma nova ordem de serviço.
 
 ### FA02
@@ -52,9 +52,9 @@ Decisão do cliente registrada no orçamento. Se aprovado, a ordem passa para "a
    1.3 O mecânico registra a decisão do cliente manualmente (FA03).
 
 ### FE02
-3. Orçamento já decidido
-   3.1 O orçamento já foi aprovado ou recusado.
-   3.2 O sistema ignora a nova resposta e mantém a decisão registrada.
+3. Orçamento já decidido, substituído ou ordem cancelada
+   3.1 O orçamento já foi aprovado ou recusado, foi substituído por um novo (UC06, FA03) ou a ordem foi cancelada.
+   3.2 O sistema ignora a nova resposta, mantém a situação registrada e informa o cliente pelo WhatsApp que aquele orçamento não aceita mais decisão.
 
 ### FE03
 3. Resposta inválida

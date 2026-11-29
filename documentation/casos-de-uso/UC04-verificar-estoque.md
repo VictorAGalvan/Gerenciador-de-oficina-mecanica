@@ -13,10 +13,10 @@ Mecânico (por meio do UC06)
 Verificar se a peça escolhida para a ordem de serviço tem quantidade suficiente em estoque e se é compatível com o modelo do veículo da ordem, devolvendo o resultado ao caso de uso que o chamou. É incluído pelo UC06 Adicionar peças à ordem.
 
 ## Pré-condições
-Existe uma ordem de serviço aberta, com veículo informado, e uma peça selecionada pelo mecânico (UC06).
+Existe uma ordem de serviço com status "aberta" (ou "aguardando aprovação", no caso do UC06 FA03), com veículo informado, e uma peça selecionada pelo mecânico (UC06).
 
 ## Pós-condições
-Resultado da verificação (disponível e compatível, estoque insuficiente ou incompatível) devolvido ao UC06. Este caso de uso não altera o estoque.
+Resultado da verificação (disponível e compatível, estoque insuficiente, incompatível, ou estoque insuficiente e incompatível ao mesmo tempo) devolvido ao UC06. Este caso de uso não altera o estoque.
 
 ## FLUXO PRINCIPAL
 ### Fluxo principal

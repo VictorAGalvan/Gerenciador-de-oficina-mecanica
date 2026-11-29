@@ -3,9 +3,9 @@
 ## Índice
 
 - [Requisitos](#requisitos)
-  - [Requisitos funcionais](./requisitos-funcionais.md)
-  - [Requisitos não funcionais](./requisitos-nao-funcionais.md)
-  - [Regras de negócio](./regras-negocio.md)
+  - [Requisitos funcionais](./requisitos-regras/requisitos-funcionais.md)
+  - [Requisitos não funcionais](./requisitos-regras/requisitos-nao-funcionais.md)
+  - [Regras de negócio](./requisitos-regras/regras-negocio.md)
 - [Casos de uso](#casos-de-uso)
   - [UC01 – Cadastrar clientes e veículos](./casos-de-uso/UC01-cadastrar-clientes-e-veiculos.md)
   - [UC02 – Controlar estoque de peças](./casos-de-uso/UC02-controlar-estoque-de-pecas.md)
@@ -17,14 +17,18 @@
   - [Diagrama de classes – modelo conceitual](#diagrama-de-classes--modelo-conceitual)
   - [Diagrama de classes – modelo de domínio](#diagrama-de-classes--modelo-de-domínio)
   - [Diagrama de máquina de estados – ordem de serviço](#diagrama-de-máquina-de-estados--ordem-de-serviço)
+- [Mockup das telas](#mockup-das-telas)
+  - [Navegação entre telas](./mockup/telas.md#navegacao)
+  - [Fluxo de status da ordem](./mockup/telas.md#status-da-ordem)
+  - [Telas do sistema](./mockup/telas.md#painel)
 
 ## Requisitos
 
 ### Índice
 
-- [Requisitos funcionais](./requisitos-funcionais.md)
-- [Requisitos não funcionais](./requisitos-nao-funcionais.md)
-- [Regras de negócio](./regras-negocio.md)
+- [Requisitos funcionais](./requisitos-regras/requisitos-funcionais.md)
+- [Requisitos não funcionais](./requisitos-regras/requisitos-nao-funcionais.md)
+- [Regras de negócio](./requisitos-regras/regras-negocio.md)
 
 ### Documentos
 
@@ -68,7 +72,13 @@
 
 ### Arquivos editáveis
 
-- [diagrama_casos_de_uso.drawio](./diagramas/diagrama_casos_de_uso.drawio)
-- [diagrama_classes_conceitual.drawio](./diagramas/diagrama_classes_conceitual.drawio)
-- [diagrama_classes_dominio.drawio](./diagramas/diagrama_classes_dominio.drawio)
-- [diagrama_maquina_estados.drawio](./diagramas/diagrama_maquina_estados.drawio)
+- [diagrama_casos_de_uso.drawio](./diagrams/diagrama_casos_de_uso.drawio)
+- [diagrama_classes_conceitual.drawio](./diagrams/diagrama_classes_conceitual.drawio)
+- [diagrama_classes_dominio.drawio](./diagrams/diagrama_classes_dominio.drawio)
+- [diagrama_maquina_estados.drawio](./diagrams/diagrama_maquina_estados.drawio)
+
+## Mockup das telas
+
+O mockup apresenta o fluxo visual do sistema e descreve brevemente a finalidade de cada tela.
+
+Consulte a [documentação das telas](./mockup/telas.md) para navegar pelo índice e abrir diretamente a seção correspondente a cada imagem.

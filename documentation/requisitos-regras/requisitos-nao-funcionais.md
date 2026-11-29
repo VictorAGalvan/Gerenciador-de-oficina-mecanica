@@ -1,6 +1,6 @@
 | ID | Requisito não funcional | Categoria |
 |----|-------------------------|-----------|
-| RNF01 | O sistema deve estar disponível durante o horário comercial (8h às 18h), podendo ser desligado nesse período apenas em caso de emergência. | Disponibilidade |
+| RNF01 | O sistema deve estar disponível durante o horário comercial (8h às 18h), podendo ser desligado nesse período apenas em caso de emergência. As respostas dos clientes enviadas pelo WhatsApp fora desse horário não podem ser perdidas e devem ser processadas quando o sistema estiver disponível. | Disponibilidade |
 | RNF02 | As manutenções devem ser realizadas fora do horário comercial. | Manutenibilidade |
 | RNF03 | Cada instância do sistema deve consumir no máximo 2 GB de RAM e 1 CPU. | Eficiência |
 | RNF04 | Cada oficina deve ter uma instância e um banco de dados próprios, sem nunca unificar os dados de oficinas diferentes. | Isolamento de dados |

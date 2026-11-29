@@ -45,8 +45,16 @@
             <mxPoint as="offset"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="i2" edge="1" parent="1" source="uc06" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=12;labelBackgroundColor=#ffffff;" target="uc04" value="«include»"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e1" edge="1" parent="1" source="uc05" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=12;labelBackgroundColor=#ffffff;" target="uc03" value="«extend»">
+        <mxCell id="i2" edge="1" parent="1" source="uc06" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=12;labelBackgroundColor=#ffffff;" target="uc04" value="«include»"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e1" edge="1" parent="1" source="uc03" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=12;labelBackgroundColor=#ffffff;" target="uc05" value="«include»">
           <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="uc01" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;fontSize=12;labelBackgroundColor=#ffffff;" target="uc03" value="«extend»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="135"/>
+              <mxPoint x="230" y="415"/>
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="am5" edge="1" parent="1" source="mec" style="endArrow=none;html=1;rounded=0;" target="uc05">
           <mxGeometry relative="1" as="geometry">

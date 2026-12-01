@@ -40,6 +40,38 @@ Cada peça é ligada aos modelos de veículo em que serve. O modelo (marca, mode
 
 Acesse o [índice da documentação](documentation/documentacao.md) para consultar os requisitos, as regras de negócio e os casos de uso do projeto.
 
+ 
+## Considerações finais
+ 
+### Principais desafios
+ 
+- **Definir o escopo:** tive que deixar features para trás para manter o escopo.
+- **Manter os artefatos coerentes:** requisitos, regras de negócio, casos de uso, telas e diagramas se referenciam entre si, e cada mudança (como o fluxo de peça sem estoque e encomenda) exigia ajustar vários deles.
+- **Modelar o ciclo de vida da ordem de serviço:** o status muda por ação do mecânico e do sistema, e há casos como orçamento refeito, aprovação pelo WhatsApp e espera por peça encomendada.
+### Aprendizados
+ 
+- Análise e projeto se alimentam: ao desenhar as telas e os diagramas apareceram lacunas nos requisitos e nos casos de uso, como remover peça da ordem, cancelar uma ordem aguardando peça e cadastrar um modelo novo ao cadastrar uma peça.
+- A máquina de estados deixou claras as transições permitidas e as regras de negócio que as limitam.
+- Ligar cada regra de negócio aos requisitos e aos casos de uso facilita achar contradições.
+- Fazer o protótipo das telas cedo mostra fluxos que faltam antes de qualquer implementação.
+### Melhorias futuras
+ 
+- Agenda de atendimentos vinculada às ordens de serviço.
+- Relatórios de clientes, veículos, peças, estoque e ordens de serviço.
+- Reserva das peças encomendadas para a ordem e tratamento de chegada parcial.
+- Registro da data do pagamento.
+- Mais de um acesso ao sistema, com identificação de quem fez cada alteração.
+## Referências
+ 
+### Fontes consultadas
+ 
+Material da disciplina de APS (slides do professor Mateus Invernisi, IFSul).
+ 
+### Ferramentas
+ 
+- **Diagramas:** Draw.io, com os arquivos editáveis em `documentation/diagramas`.
+- **Protótipo das telas:** Canva, com o arquivo exportado em `documentation/mockup/Telas-oficina.pptx`.
+
 ## Declaração de uso de IA
 
 Utilizei o Claude (Anthropic), modelo Claude Sonnet 5.5, em três momentos do trabalho:

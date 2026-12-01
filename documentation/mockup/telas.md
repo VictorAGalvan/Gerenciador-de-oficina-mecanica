@@ -2,7 +2,6 @@
 
 Use o índice para ir diretamente até a seção da tela. Todas as imagens desta documentação estão incluídas neste mesmo arquivo.
 
-<a id="navegacao"></a>
 ## Navegação
 
 <pre>
@@ -10,18 +9,23 @@ Use o índice para ir diretamente até a seção da tela. Todas as imagens desta
 ├── <a href="#clientes">Clientes</a>
 │   ├── <a href="#novo-cliente">Novo cliente</a>
 │   ├── <a href="#editar-cliente">Editar cliente</a>
+│   ├── <a href="#editar-veiculo">Editar veículo</a>
 │   └── <a href="#novo-veiculo">Novo veículo</a>
-│       └── <a href="#novo-modelo">Novo modelo</a>
+│       ├── <a href="#novo-modelo">Novo modelo</a>
+│       └── <a href="#editar-modelo">Editar modelo</a>
 │
 ├── <a href="#pecas-e-estoque">Peças e estoque</a>
 │   ├── <a href="#nova-peca">Nova peça</a>
 │   │   └── <a href="#novo-modelo">Novo modelo</a>
+│   ├── <a href="#editar-peca">Editar peça</a>
 │   └── Entrada e saída
 │       ├── <a href="#entrada-por-compra">Entrada por compra</a>
 │       └── <a href="#entrada-por-chegada-de-encomenda">Entrada por chegada de encomenda</a>
 │
 └── <a href="#ordens-de-servico">Ordens de serviço</a>
     ├── <a href="#nova-ordem">Nova ordem</a>
+    │   ├── <a href="#novo-cliente">Novo cliente</a>
+    │   └── <a href="#novo-veiculo">Novo veículo</a>
     └── <a href="#ordem">Ordem</a>
         ├── Adicionar peça
         │   ├── <a href="#adicionar-peca-estoque-insuficiente">Estoque insuficiente</a>
@@ -34,7 +38,6 @@ Use o índice para ir diretamente até a seção da tela. Todas as imagens desta
         └── <a href="#atualizar-status">Atualizar status</a>
 </pre>
 
-<a id="status-da-ordem"></a>
 ## Status da ordem
 
 ```
@@ -49,7 +52,6 @@ aberta
 └── cancelada (desistência)
 ```
 
-<a id="painel"></a>
 ## Painel
 
 Tela inicial do sistema, com acesso rápido às principais áreas e informações gerais da oficina.
@@ -60,7 +62,7 @@ Tela inicial do sistema, com acesso rápido às principais áreas e informaçõe
 
 ## Clientes
 
-Lista os clientes cadastrados e permite localizar, cadastrar ou editar seus dados.
+Lista os clientes cadastrados e os veículos do cliente selecionado, e permite localizar, cadastrar ou editar seus dados.
 
 ![Clientes](telas/clientes.png)
 
@@ -91,6 +93,15 @@ Cadastro de veículo vinculado ao cliente selecionado.
 
 [Voltar ao índice](#navegacao)
 
+<a id="editar-veiculo"></a>
+## Editar veículo
+
+Permite alterar os dados de um veículo existente. O cliente dono do veículo não pode ser trocado.
+
+![Editar veículo](telas/editar-veiculo.png)
+
+[Voltar ao índice](#navegacao)
+
 <a id="novo-modelo"></a>
 ## Novo modelo
 
@@ -100,10 +111,19 @@ Formulário para cadastrar um modelo de veículo quando ele ainda não existe no
 
 [Voltar ao índice](#navegacao)
 
+<a id="editar-modelo"></a>
+## Editar modelo
+
+Permite alterar a marca, o modelo ou o ano de um modelo de veículo. A alteração vale para todos os veículos e peças ligados a ele.
+
+![Editar modelo](telas/editar-modelo.png)
+
+[Voltar ao índice](#navegacao)
+
 <a id="pecas-e-estoque"></a>
 ## Peças e estoque
 
-Exibe as peças disponíveis e permite acompanhar e gerenciar o estoque da oficina.
+Exibe as peças disponíveis e permite acompanhar o estoque da oficina, editar os dados das peças e registrar entradas e saídas.
 
 ![Peças e estoque](telas/pecas-e-estoque.png)
 
@@ -115,6 +135,15 @@ Exibe as peças disponíveis e permite acompanhar e gerenciar o estoque da ofici
 Cadastro de uma nova peça no estoque, incluindo seus dados e compatibilidade.
 
 ![Nova peça](telas/nova-peca.png)
+
+[Voltar ao índice](#navegacao)
+
+<a id="editar-peca"></a>
+## Editar peça
+
+Permite alterar os dados e a compatibilidade de uma peça. A quantidade em estoque só muda por entrada ou saída.
+
+![Editar peça](telas/editar-peca.png)
 
 [Voltar ao índice](#navegacao)
 
@@ -148,7 +177,7 @@ Lista as ordens de serviço e permite acompanhar seus clientes, veículos e stat
 <a id="nova-ordem"></a>
 ## Nova ordem
 
-Abre o formulário para registrar uma nova ordem de serviço.
+Abre o formulário para registrar uma nova ordem de serviço. Se o cliente ou o veículo ainda não estiver cadastrado, é possível cadastrá-lo por aqui.
 
 ![Nova ordem](telas/nova-ordem.png)
 
@@ -193,7 +222,7 @@ Mostra a ordem com a encomenda pendente, à espera da chegada da peça. Nesse st
 <a id="ordem-aguardando-aprovacao"></a>
 ## Ordem aguardando aprovação
 
-Indica que o orçamento foi enviado e aguarda a aprovação do cliente. O mecânico pode registrar a aprovação ou a recusa, alterar as peças ou cancelar a ordem.
+Indica que o orçamento foi enviado e aguarda a aprovação do cliente. O mecânico pode registrar a aprovação ou a recusa, alterar as peças ou o valor do serviço (o que volta a ordem para aberta) ou cancelar a ordem.
 
 ![Ordem aguardando aprovação](telas/ordem-aguardando-aprovacao.png)
 

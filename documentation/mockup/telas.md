@@ -27,7 +27,8 @@ Use o índice para ir diretamente até a seção da tela. Todas as imagens desta
     │   ├── <a href="#novo-cliente">Novo cliente</a>
     │   └── <a href="#novo-veiculo">Novo veículo</a>
     └── <a href="#ordem">Ordem</a>
-        ├── Adicionar peça
+        ├── <a href="#adicionar-peca">Adicionar peça</a>
+        │   ├── <a href="#adicionar-peca-menu-compativeis">Peças compatíveis</a>
         │   ├── <a href="#adicionar-peca-estoque-insuficiente">Estoque insuficiente</a>
         │   │   └── <a href="#ordem-aguardando-peca">Ordem aguardando peça</a>
         │   └── <a href="#adicionar-peca-incompativel">Peça incompatível</a>
@@ -189,6 +190,16 @@ Abre o formulário para registrar uma nova ordem de serviço. Se o cliente ou o 
 Apresenta os dados da ordem de serviço, suas peças, serviços e ações disponíveis, como adicionar ou remover peças, enviar o orçamento e cancelar a ordem.
 
 ![Ordem](telas/ordem-aberta.png)
+
+[Voltar ao índice](#navegacao)
+
+<a id="adicionar-peca"></a>
+<a id="adicionar-peca-menu-compativeis"></a>
+## Adicionar peça - peças compatíveis
+
+Permite selecionar uma peça compatível com o modelo do veículo da ordem e adicionar a quantidade disponível ao serviço.
+
+![Adicionar peça - peças compatíveis](telas/adicionar-peca-menu-compativeis.png)
 
 [Voltar ao índice](#navegacao)
 
